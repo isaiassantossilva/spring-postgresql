@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:17.7-alpine3.22
+    environment:
+      POSTGRES_USER: spring-postgresql
+      POSTGRES_PASSWORD: spring-postgresql
+      POSTGRES_DB: spring-postgresql
+    volumes:
+      - postgresql_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+volumes:
+  postgresql_data:

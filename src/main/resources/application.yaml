@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: spring-postgresql
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/spring-postgresql
+    username: spring-postgresql
+    password: spring-postgresql
+
+  jpa:
+    open-in-view: false
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
