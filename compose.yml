@@ -9,6 +9,11 @@ services:
       - postgresql_data:/var/lib/postgresql/data
     ports:
       - "5432:5432"
+    deploy:
+      resources:
+        limits:
+          cpus: '1'
+          memory: '1GB'
 
 volumes:
   postgresql_data:
